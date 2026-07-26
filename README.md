@@ -2,9 +2,9 @@
 <h1 align="center">Hi 👋, I'm Pradeep</h1>
 <h3 align="center">🚀 Exploring efficient algorithms and solving problems with optimized data structures.</h3>
 
-<p align="center">
+<!-- <p align="center">
   <img src="..." width="400"/>
-</p>
+</p> -->
 
 
 
