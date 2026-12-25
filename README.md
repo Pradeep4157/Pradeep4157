@@ -14,8 +14,8 @@
 <p align="left">
 <a href="https://www.linkedin.com/in/pradeep-kumar-jha-91b529268/" target="_blank"><img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" height="30"/></a>&nbsp;&nbsp;&nbsp;
 <a href="https://leetcode.com/u/Pradeep_leetcode_415/" target="_blank"><img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/leet-code.svg" height="30"/></a>&nbsp;&nbsp;&nbsp;
-<a href="https://codeforces.com/profile/Pradeepkj154" target="_blank"><img src="https://codeforces.com/codeforces.org/s/12078/images/codeforces-sponsored-by-ton.png" height="30"/></a>&nbsp;&nbsp;&nbsp;
-<a href="https://www.codechef.com/users/pradeepkr415" target="_blank"><img src="https://raw.githubusercontent.com/github/explore/c432a21abaa4326f9e64194b3a0a7224b4069ace/topics/codechef/codechef.png" height="30"/></a>
+<a href="https://codeforces.com/profile/Pradeep___" target="_blank"><img src="https://codeforces.com/codeforces.org/s/12078/images/codeforces-sponsored-by-ton.png" height="30"/></a>&nbsp;&nbsp;&nbsp;
+<a href="https://www.codechef.com/users/mahoraga_0211" target="_blank"><img src="https://raw.githubusercontent.com/github/explore/c432a21abaa4326f9e64194b3a0a7224b4069ace/topics/codechef/codechef.png" height="30"/></a>
 </p>
 <h3 align="left">Languages and Tools:</h3>
 <p align="left">
